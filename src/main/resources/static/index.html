@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Spring Boot WebSocket Chat App</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+
+        <div id="username-page">
+            <div class="username-page-container">
+                <h1 class="title">Digite seu username para entrar no chatroom</h1>
+                <form id="usernameForm" name="usernameForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Username" autocomplete="off" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="accent username-submit">Entrar no Chat</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="chat-page" class="hidden">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Spring WebSocket Chat Demo</h2>
+                </div>
+                <div class="connecting">
+                    <span>Conectando...</span>
+                </div>
+                <ul id="messageArea" class="message-area">
+
+                </ul>
+                <form id="messageForm" name="messageForm" class="message-form">
+                    <div class="input-group">
+                        <input type="text" id="message" placeholder="Digite uma mensagem..." autocomplete="off" class="form-control"/>
+                        <button type="submit" class="accent message-submit">Enviar</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.5.1/sockjs.min.js"></script> <!-- Biblioteca SockJS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.js"></script> <!-- Biblioteca STOMP -->
+        <script src="/js/main.js"></script>
+    </body>
+</html>
