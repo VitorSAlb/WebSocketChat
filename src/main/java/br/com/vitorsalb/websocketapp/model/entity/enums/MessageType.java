@@ -1,4 +1,4 @@
-package br.com.vitorsalb.websocketapp.chat;
+package br.com.vitorsalb.websocketapp.model.entity.enums;
 
 public enum MessageType {
 

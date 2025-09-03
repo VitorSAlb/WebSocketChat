@@ -1,7 +1,7 @@
 package br.com.vitorsalb.websocketapp.config;
 
-import br.com.vitorsalb.websocketapp.chat.ChatMessage;
-import br.com.vitorsalb.websocketapp.chat.MessageType;
+import br.com.vitorsalb.websocketapp.model.entity.ChatMessage;
+import br.com.vitorsalb.websocketapp.model.entity.enums.MessageType;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
